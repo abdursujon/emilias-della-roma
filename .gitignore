@@ -1,0 +1,17 @@
+config/
+.env
+.env.*
+
+.idea/
+.vscode/
+*.swp
+*~
+
+desktop.ini
+Thumbs.db
+.DS_Store
+
+vendor/
+node_modules/
+
+*.log
